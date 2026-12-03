@@ -1,0 +1,39 @@
+# Allowlist of paths (relative to $HOME) that export.sh copies into home/.
+# Only what is listed here ends up in the repo. Directories need a trailing slash.
+# Never add files that hold secrets; put those in ~/.config/secrets/env instead.
+
+# Shell, editors, git
+.zshrc
+.p10k.zsh
+.vimrc
+.screenrc
+
+# Hyprland desktop
+.config/hypr/
+.config/uwsm/
+.config/noctalia/
+.config/fuzzel/
+.config/hypremoji/
+.config/satty/
+.config/xsettingsd/
+.config/nwg-look/
+.config/systemd/user/
+
+# Theming
+.config/fontconfig/
+.config/kdeglobals
+
+# Terminals and CLI tools
+.config/kitty/
+.config/yazi/
+.config/k9s/aliases.yaml
+
+# Apps and system
+.config/dolphinrc
+.config/code-flags.conf
+.config/chrome-flags.conf
+.config/pipewire
+.congig/voxtype/config.toml
+
+# Agent skills
+.agents/skills/unslop/
