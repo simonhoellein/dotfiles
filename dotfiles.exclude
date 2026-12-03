@@ -1,0 +1,10 @@
+# rsync exclude patterns applied inside the allowlisted directories.
+*.bak
+*.log
+*.pyc
+__pycache__/
+*.db
+*.pickle
+*_history
+recents.json
+thumbnail.png
